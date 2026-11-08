@@ -1,6 +1,6 @@
 cask "kura" do
-  version "0.5.1"
-  sha256 "2dfe6801a211fa507e99c151b66a5792e290a0d5968b86a2b6c0eb57fd3083c3"
+  version "0.5.2"
+  sha256 "3f24b2286e854ee14de60fdc812e0716ddae87aa0e2659a96fdfb9e7033c509b"
 
   url "https://github.com/dinggi5/kura/releases/download/v#{version}/Kura_#{version}_aarch64.dmg"
   name "Kura"
