@@ -24,6 +24,7 @@ cask "kura" do
   depends_on :macos
 
   app "Kura.app"
+  binary "#{appdir}/Kura.app/Contents/MacOS/kura-cli", target: "kura"
 
   # 메뉴바 상주 앱이라 삭제 전에 종료시켜야 한다. 자동 시작을 켜 뒀으면
   # tauri-plugin-autostart 가 만든 LaunchAgent 도 함께 내린다.
